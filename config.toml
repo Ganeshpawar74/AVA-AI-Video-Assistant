@@ -1,0 +1,7 @@
+[server]
+# Disables the file watcher that triggers the torchvision/transformers spam
+fileWatcherType = "none"
+ 
+[browser]
+gatherUsageStats = false
+ 
